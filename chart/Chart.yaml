@@ -2,8 +2,8 @@ apiVersion: v2
 name: ferdium-server
 description: A Helm chart for deploying the Ferdium Server on Kubernetes
 type: application
-version: 0.1.1
-appVersion: "2.0.14"
+version: 0.1.2
+appVersion: "2.0.15"
 maintainers:
   - name: digrouz
     email: digrouz+github@proton.me
